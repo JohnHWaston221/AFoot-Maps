@@ -1,0 +1,42 @@
+{
+  "format": "AFMC1",
+  "tag": "vmap-v1",
+  "dir": "/map/vmap",
+  "totalFiles": 4,
+  "totalBytes": 3875801438,
+  "files": [
+    {
+      "name": "z12_0.afmc",
+      "zoom": 12,
+      "shard": 0,
+      "size": 582317642,
+      "sha256": "e648bc3af29c6c5a7ee1d2c80162a6e0cd87ac94c64169489d199ba4c65bd345",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/vmap-v1/z12_0.afmc"
+    },
+    {
+      "name": "z13_0.afmc",
+      "zoom": 13,
+      "shard": 0,
+      "size": 847805496,
+      "sha256": "6a3ddbcd08aca4beabe1d69916f3537b214abd313d76cb22bb19eee3ba6db65d",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/vmap-v1/z13_0.afmc"
+    },
+    {
+      "name": "z14_0.afmc",
+      "zoom": 14,
+      "shard": 0,
+      "size": 1145301452,
+      "sha256": "a906b89d4c01f319881e91cbd0c95be3e537d5f421cb708725a6de89cf9d7edc",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/vmap-v1/z14_0.afmc"
+    },
+    {
+      "name": "z15_0.afmc",
+      "zoom": 15,
+      "shard": 0,
+      "size": 1300376848,
+      "sha256": "b00b98ba6a0448ab73a4a2ded9ce67db3232c70874d0806cc507d5d16d18484f",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/vmap-v1/z15_0.afmc"
+    }
+  ],
+  "publishedAt": "2026-12-26"
+}
