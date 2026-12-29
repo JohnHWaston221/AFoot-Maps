@@ -1,0 +1,264 @@
+{
+  "format": "PMTILES-PACKS-1",
+  "tag": "pmtiles-v2",
+  "repo": "JohnHWaston221/AFoot-Maps",
+  "baseUrl": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2",
+  "publishedAt": "2026-12-29",
+  "generatedAt": "2026-12-29 17:14:43",
+  "packCount": 36,
+  "totalBytes": 2862511228.0,
+  "packs": [
+    {
+      "slug": "beijing",
+      "size": 48008267,
+      "sha256": "3677fdb021aa765e735a8424b145beed9b013257be5aa8620942061457edd306",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/beijing.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "tianjin",
+      "size": 20308484,
+      "sha256": "2936b4e8a0c89f6389f12a2f01a5ccacacafbde555cef10a349df4808b94d818",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/tianjin.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "hebei",
+      "size": 118407052,
+      "sha256": "bf73b311d8303ff269a8b0aca74cebe9c5f114b9158b6db5329ed72d9046cc5c",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/hebei.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "shanxi",
+      "size": 56683300,
+      "sha256": "5bbf92641e732dd93496f82313911567dd9da5f907f87d550d8edae36fc93ba5",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/shanxi.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "neimenggu",
+      "size": 91281252,
+      "sha256": "0749e87a447a1162b7fde375890d940be6b5dd397821112e3ab21950dc93b024",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/neimenggu.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "liaoning",
+      "size": 58169818,
+      "sha256": "fbcace2564e9372366fa5a1383af851c6566c33d1ce0a1cf033476b02e2e28c4",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/liaoning.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "jilin",
+      "size": 63579487,
+      "sha256": "b9d9366131ed5b5ad8504f26c96311094af541e924fca5420321039abf99ac40",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/jilin.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "heilongjiang",
+      "size": 80351336,
+      "sha256": "1f797cc08a053079268376db0b9fcfb838561f20cbb481879a8bf92290b92ca6",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/heilongjiang.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "shanghai",
+      "size": 27911297,
+      "sha256": "d3faa3f4280fb2dff80b5225a1e8bd7800bb63ddab7eec3821c725801983f4db",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/shanghai.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "jiangsu",
+      "size": 121914396,
+      "sha256": "f2a912fa723c7750be4407f890c4725f54ad6287cab96ea4a2ad587ba0fbbf65",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/jiangsu.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "zhejiang",
+      "size": 133552908,
+      "sha256": "f0c7f32b3e32a1cc146b6b77dcab631d99be8e4aa469fbab9ac3ee926a4b3c08",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/zhejiang.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "anhui",
+      "size": 73761147,
+      "sha256": "56d090b0bc9c99d63724fdaa2d749a1fc07c3c30c60c6ea058d07332fa42783f",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/anhui.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "fujian",
+      "size": 66483443,
+      "sha256": "928b1700893243f1510f39f6f05e0bd3103d2aaf5bc66bf3fce47fe8ce5d94c3",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/fujian.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "jiangxi",
+      "size": 81445278,
+      "sha256": "4849724ce31e35ae07987c37f00d9e690bb948bc2122a118b668c005c624be21",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/jiangxi.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "shandong",
+      "size": 125206659,
+      "sha256": "1d029696249e63510c433cf9179ce1720258076387d883ed6793b379690a41ca",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/shandong.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "henan",
+      "size": 88581176,
+      "sha256": "d0a998c88832f8192cbde9adf6e8d8f9102747fc94c68c9537cea755c77cc9af",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/henan.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "hubei",
+      "size": 88794935,
+      "sha256": "43546df82831ea7b9388e469639b6656d82ceabb28952e8dfe15c1e5d7182abe",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/hubei.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "hunan",
+      "size": 82621694,
+      "sha256": "023caab17253c134c0d31d55487720b57aea32fad8feae95627aa17dd4d03e64",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/hunan.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "guangdong",
+      "size": 180369564,
+      "sha256": "1ed0a6375cb66dce8d91d8fdab308642395f2e0156fbc740755dcbdb9c6db842",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/guangdong.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "guangxi",
+      "size": 93420530,
+      "sha256": "7ee1dcbb70b8abcdb6b0e1497d2bceb8208e0dfcaa22199ec3430c155a585c67",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/guangxi.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "hainan",
+      "size": 16806153,
+      "sha256": "a19d104ee596e616c2d945b1f4f653527ff25baf284173fbe0c28a680508e0c4",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/hainan.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "chongqing",
+      "size": 47830006,
+      "sha256": "badae5cb786b501cfcfa953d39499dbd6e695c1b34a538dc924133f85676dd45",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/chongqing.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "sichuan",
+      "size": 181707717,
+      "sha256": "25e64444090b737b7ccf4923b723647e1c873a144488bf6cc4837bfa2a0bc30e",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/sichuan.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "guizhou",
+      "size": 53249714,
+      "sha256": "fe285afd1b38f4697e5bb9cdc3be60a37a9496352ba6f7dd4158a9d6d22d38f9",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/guizhou.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "yunnan",
+      "size": 150650816,
+      "sha256": "f7e18ef3655042f19ade83370ee40eb3e4f1b78d2ff857d6e249de75490f2728",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/yunnan.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "xizang",
+      "size": 71012642,
+      "sha256": "a917d18fc836f800412dbca2a8a5b55faa7dc5af3ab327eaad0bccd867a1f299",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/xizang.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "shaanxi",
+      "size": 163527552,
+      "sha256": "62a10d793beffc328584968a1e48f6ac113845ffedd64e3dba2af487dff2d64f",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/shaanxi.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "gansu",
+      "size": 105105789,
+      "sha256": "c4f07a210b09be7ca4bd80f9719b5f8e4b8076f2d2dcc00135312546dc6be2cf",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/gansu.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "qinghai",
+      "size": 38741712,
+      "sha256": "48380628f30d7f26f24c42c441cff55f5f3f417e1efb97d789eecd0d4ab10537",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/qinghai.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "ningxia",
+      "size": 15148447,
+      "sha256": "93e78ecb50e4ed6064c6b4217533ae2b9036e1d11cf6bd998e6e649c605d68f1",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/ningxia.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "xinjiang",
+      "size": 82344017,
+      "sha256": "427b7707ef7ef16e78dd899dac24483fcfc8c5f0e9f1d814859e952b08b97f3c",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/xinjiang.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "taiwan",
+      "size": 136252720,
+      "sha256": "71340147b00fa55efb26cee70846792e9f19c17183ebf3db486815ff7d5ca794",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/taiwan.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "hongkong",
+      "size": 18274771,
+      "sha256": "35b7c3e2b83faea638b701ab824bc691197a43d96bd639d5a26e94c3ff2e1089",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/hongkong.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "macao",
+      "size": 216794,
+      "sha256": "ab7b3d4b3204f2f0c9b3da5a1e5e27d870351c9985d1f8bc859f83d07591615b",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/macao.pmtiles",
+      "builtin": false
+    },
+    {
+      "slug": "chengdu",
+      "size": 39964489,
+      "sha256": "58992f8b327492415f6ef4aa08b7b291daa2a3a57fba2ab67fd1d51f0b5ef4c5",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/chengdu.pmtiles",
+      "builtin": true
+    },
+    {
+      "slug": "national_low",
+      "size": 40825866,
+      "sha256": "49dc123350b81c16f9f63db04f970e9cc53292197f652c6737ccb33e9e4f4d1f",
+      "url": "https://github.com/JohnHWaston221/AFoot-Maps/releases/download/pmtiles-v2/national_low.pmtiles",
+      "builtin": true
+    }
+  ]
+}
